@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4eb">
+  <meta name="description" content="Студія фуд-флористики sashka.buket у Фастові. Їстівні букети, зефірні тюльпани та подарункові бокси на замовлення.">
+  <title>sashka.buket — студія фуд-флористики у Фастові</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="sashka.buket — на початок">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 29c-8-5-15-10-15-17 5 0 9 3 12 7-3-6-2-11 3-16 5 5 6 10 3 16 3-4 7-7 12-7 0 7-7 12-15 17Z"/><path d="M24 29v12m0-5c-6 0-10-3-13-7 6-1 10 2 13 7Zm0 3c5-1 9-4 12-9-6 0-10 4-12 9Z"/></g></svg>
+        <span>sashka<span class="brand-dot">.</span>buket</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Меню <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Основна навігація">
+        <a href="#catalog">Каталог</a><a href="#process">Як замовити</a><a href="#reviews">Відгуки</a>
+        <a class="nav-order" href="#order">Залишити заявку <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="line"></span> Студія фуд-флористики · Фастів</p>
+          <h1>Букети, які<br>хочеться <em>з’їсти</em></h1>
+          <p class="hero-description">Зефірні тюльпани, смачні композиції та подарункові бокси, створені з любов’ю у Фастові.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog">Обрати букет <span aria-hidden="true">↗</span></a>
+            <a class="button outline" href="https://www.instagram.com/sashka.buket/" target="_blank" rel="noopener noreferrer">Замовити в Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">◷</span><span>Приймаємо замовлення за <strong>2–4 дні</strong></span></div>
+        </div>
+        <figure class="hero-visual">
+          <img src="assets/hero.svg" alt="Ілюстрація букета з рожевих зефірних тюльпанів у крафтовому папері" width="620" height="610">
+          <figcaption><span>Ілюстрація</span><span>Зефірні тюльпани</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="catalog section" id="catalog">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span class="line"></span> Наш асортимент</p><h2>Каталог букетів</h2></div><p>Оберіть напрям, а склад і деталі узгодимо разом.</p></div>
+        <div class="catalog-grid" id="catalog-grid"></div>
+        <noscript><p>Для перегляду каталогу увімкніть JavaScript або напишіть нам у <a href="https://www.instagram.com/sashka.buket/">Instagram</a>.</p></noscript>
+      </div>
+    </section>
+    <section class="section process" id="process">
+      <div class="container"><p class="eyebrow"><span class="line"></span> Від ідеї до подарунка</p><h2>Як проходить замовлення</h2>
+        <div class="steps">
+          <article><span class="step-number">01</span><h3>Оберіть композицію</h3><p>Знайдіть категорію в каталозі або напишіть свою ідею.</p></article>
+          <article><span class="step-number">02</span><h3>Узгодьте деталі</h3><p>Обговоримо склад і дату. Звертайтеся за 2–4 дні до події.</p></article>
+          <article><span class="step-number">03</span><h3>Отримайте подарунок</h3><p>Зберемо композицію та доставимо Фастовом або відправимо поштою.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section reviews" id="reviews">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow"><span class="line"></span> Враження</p><h2>Відгуки клієнтів</h2></div><a class="text-link" href="https://www.instagram.com/sashka.buket/" target="_blank" rel="noopener noreferrer">Актуальне «Відгуки» в Instagram ↗</a></div>
+        <div class="review-grid">
+          <article class="review-placeholder"><span aria-hidden="true">“</span><p>Тут буде відгук про зефірний букет.</p><small>Місце для відгуку клієнта</small></article>
+          <article class="review-placeholder"><span aria-hidden="true">“</span><p>Тут буде відгук про подарункову композицію.</p><small>Місце для відгуку клієнта</small></article>
+          <article class="review-placeholder"><span aria-hidden="true">“</span><p>Тут буде відгук про замовлення й доставку.</p><small>Місце для відгуку клієнта</small></article>
+        </div>
+      </div>
+    </section>
+    <section class="section order" id="order">
+      <div class="container order-grid">
+        <div><p class="eyebrow"><span class="line"></span> Заявка</p><h2>Замовити букет</h2><p>Заповніть форму, скопіюйте готовий текст і надішліть його нам в Instagram. Наявність і вартість підтвердимо особисто.</p>
+          <div class="contact-actions"><a class="button outline" href="tel:+380637206492">Зателефонувати ↗</a><a class="text-link" href="https://www.instagram.com/sashka.buket/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+        </div>
+        <form id="order-form" class="order-form">
+          <div class="form-row"><label>Ваше ім’я<input name="name" autocomplete="name" required maxlength="80" placeholder="Олександра"></label><label>Телефон або нік<input name="contact" required maxlength="100" placeholder="Телефон, Telegram чи Instagram"></label></div>
+          <div class="form-row"><label>Категорія<select name="category" id="category" required><option value="">Оберіть категорію</option></select></label><label>Бажана дата<input name="date" id="date" type="date" required></label></div>
+          <p class="field-hint" id="date-hint" aria-live="polite">На виготовлення потрібно 2–4 дні.</p>
+          <label>Коментар<textarea name="comment" rows="3" maxlength="1000" placeholder="Побажання до складу, нагода, доставка…"></textarea></label>
+          <button class="button primary" type="submit">Підготувати заявку <span aria-hidden="true">↗</span></button>
+          <div class="prepared" id="prepared" hidden><label>Текст заявки<textarea id="message" rows="7" readonly></textarea></label><div class="contact-actions"><button class="button outline" type="button" id="copy">Скопіювати</button><a class="button primary" href="https://www.instagram.com/sashka.buket/" target="_blank" rel="noopener noreferrer">Відкрити Instagram ↗</a></div><p id="copy-status" aria-live="polite"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-grid"><div><a class="footer-brand" href="#top">sashka.buket</a><p>Студія фуд-флористики</p></div><div><strong>Фастів, Київська область</strong><p>Доставка містом і відправлення поштою за погодженням.</p></div><div><a href="tel:+380637206492">+38 (063) 7206 492</a><a href="https://www.instagram.com/sashka.buket/" target="_blank" rel="noopener noreferrer">@sashka.buket</a><a href="https://www.instagram.com/stetsenko.al/" target="_blank" rel="noopener noreferrer">@stetsenko.al</a></div></div></footer>
+</body>
+</html>
